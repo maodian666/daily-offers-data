@@ -1,6 +1,6 @@
 {
-  "version": 62,
-  "updated_at": "2026-11-30T09:30:40.097Z",
+  "version": 63,
+  "updated_at": "2026-11-30T09:31:17.966Z",
   "site": {
     "id": "site-daily-offers",
     "site_key": "daily-offers",
@@ -297,6 +297,23 @@
               "label": null,
               "value": null,
               "url": "https://1.yoourl.net/link/10015356afcfeb6b8ea41002eWhSQfv4"
+            },
+            {
+              "id": "2596223e-d46e-448b-838c-6b370f4aa80f",
+              "platform_id": "7e7ca94e-1f49-405c-8727-ec28c6099469",
+              "type": "link",
+              "sort_order": 2,
+              "enabled": 1,
+              "app_url": "",
+              "claim_url": "https://h5.sichuanyunzhan.com/node/entry/x4dXB2?templateType=system&entryType=middle&pid=85a94c4b09e99798ced4&t=1796030960",
+              "app_label": "",
+              "claim_label": "",
+              "action_mode": "none",
+              "action_label": null,
+              "text": "美团闪购红包",
+              "label": null,
+              "value": null,
+              "url": "https://h5.sichuanyunzhan.com/node/entry/x4dXB2?templateType=system&entryType=middle&pid=85a94c4b09e99798ced4&t=1796030960"
             }
           ]
         }
