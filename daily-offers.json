@@ -1,6 +1,6 @@
 {
-  "version": 58,
-  "updated_at": "2026-11-30T09:24:06.415Z",
+  "version": 59,
+  "updated_at": "2026-11-30T09:25:08.494Z",
   "site": {
     "id": "site-daily-offers",
     "site_key": "daily-offers",
@@ -445,6 +445,23 @@
               "label": null,
               "value": null,
               "url": "https://open-v1.cdyunzhanxinxi.com/link/10009366afd4916395e01002PmUpNmso"
+            },
+            {
+              "id": "7119698b-9929-44e1-b5c1-cd09cea70855",
+              "platform_id": "e8b71eaa-cc9d-42d2-b0c6-fe94e960cd0e",
+              "type": "link",
+              "sort_order": 1,
+              "enabled": 1,
+              "app_url": "",
+              "claim_url": "https://yoourl.net/link/10013096affbb48810f81002AnHsZR5M",
+              "app_label": "",
+              "claim_label": "",
+              "action_mode": "none",
+              "action_label": null,
+              "text": "秒杀大额券",
+              "label": null,
+              "value": null,
+              "url": "https://yoourl.net/link/10013096affbb48810f81002AnHsZR5M"
             }
           ]
         }
