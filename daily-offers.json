@@ -1,6 +1,6 @@
 {
-  "version": 56,
-  "updated_at": "2026-11-23T12:12:03.676Z",
+  "version": 57,
+  "updated_at": "2026-11-30T09:22:10.254Z",
   "site": {
     "id": "site-daily-offers",
     "site_key": "daily-offers",
@@ -452,7 +452,7 @@
     },
     {
       "id": "1c8883b2-cfcd-40b3-adf2-4be1581a31f4",
-      "name": "业务集合页",
+      "name": "集合页",
       "sort_order": 4,
       "enabled": 1,
       "platforms": [
