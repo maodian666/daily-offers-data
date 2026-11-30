@@ -1,6 +1,6 @@
 {
-  "version": 59,
-  "updated_at": "2026-11-30T09:25:08.494Z",
+  "version": 60,
+  "updated_at": "2026-11-30T09:25:47.030Z",
   "site": {
     "id": "site-daily-offers",
     "site_key": "daily-offers",
@@ -462,6 +462,23 @@
               "label": null,
               "value": null,
               "url": "https://yoourl.net/link/10013096affbb48810f81002AnHsZR5M"
+            },
+            {
+              "id": "29f73d7d-7f2b-4539-824b-894b5acc9947",
+              "platform_id": "e8b71eaa-cc9d-42d2-b0c6-fe94e960cd0e",
+              "type": "link",
+              "sort_order": 3,
+              "enabled": 1,
+              "app_url": "",
+              "claim_url": "https://1.yoourl.com/link/10010066affbbae967da10028YfsiwKa",
+              "app_label": "",
+              "claim_label": "",
+              "action_mode": "none",
+              "action_label": null,
+              "text": "酒店专享红包",
+              "label": null,
+              "value": null,
+              "url": "https://1.yoourl.com/link/10010066affbbae967da10028YfsiwKa"
             }
           ]
         }
