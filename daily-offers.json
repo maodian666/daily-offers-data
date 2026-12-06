@@ -1,6 +1,6 @@
 {
-  "version": 65,
-  "updated_at": "2026-12-06T02:16:09.020Z",
+  "version": 66,
+  "updated_at": "2026-12-06T02:18:04.323Z",
   "site": {
     "id": "site-daily-offers",
     "site_key": "daily-offers",
@@ -301,18 +301,18 @@
             {
               "id": "2596223e-d46e-448b-838c-6b370f4aa80f",
               "platform_id": "7e7ca94e-1f49-405c-8727-ec28c6099469",
-              "type": "link",
+              "type": "code",
               "sort_order": 2,
               "enabled": 1,
-              "app_url": "",
-              "claim_url": "https://h5.sichuanyunzhan.com/node/entry/x4dXB2?templateType=system&entryType=middle&pid=85a94c4b09e99798ced4&t=1796030960",
-              "app_label": "",
+              "app_url": "imeituan://www.meituan.com/takeout/browser?inner_url=https%3A%2F%2Fclick.meituan.com%2Ft%3Ft%3D1%26c%3D2%26p%3DNkhcJL1zn4Hd&lch=cps:mtlm:10:b9831c934ad648519d5bf0be5e24eaad:85a94c4b09e99798ced4:273:1696797023346810929",
+              "claim_url": "",
+              "app_label": "打开美团",
               "claim_label": "",
               "action_mode": "none",
               "action_label": null,
-              "text": "美团闪购红包",
-              "label": null,
-              "value": null,
+              "text": null,
+              "label": "美团闪购红包",
+              "value": "1来美团，吃得更好，生活更好❤️复制整条信息，打开👉美团👈 http:/💰o9ZTMxN2YzY2M💰",
               "url": "https://h5.sichuanyunzhan.com/node/entry/x4dXB2?templateType=system&entryType=middle&pid=85a94c4b09e99798ced4&t=1796030960"
             }
           ]
