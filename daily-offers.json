@@ -1,6 +1,6 @@
 {
-  "version": 68,
-  "updated_at": "2026-12-11T14:44:53.558Z",
+  "version": 69,
+  "updated_at": "2026-12-11T14:48:27.705Z",
   "site": {
     "id": "site-daily-offers",
     "site_key": "daily-offers",
@@ -524,7 +524,7 @@
     {
       "id": "60040e26-487d-4117-8bac-483ba55835d5",
       "name": "低价流量卡",
-      "url": "https://sd.sddalanggou.cn/ProductEn/Index/422622e32fc2e076",
+      "url": "https://web.haokalingqu.com/home/422622e32fc2e076",
       "sort_order": 1,
       "enabled": 1
     }
