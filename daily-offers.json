@@ -1,6 +1,6 @@
 {
-  "version": 71,
-  "updated_at": "2026-12-13T07:19:09.574Z",
+  "version": 72,
+  "updated_at": "2026-12-13T07:19:40.882Z",
   "site": {
     "id": "site-daily-offers",
     "site_key": "daily-offers",
@@ -506,7 +506,25 @@
           "preview_limit": 3,
           "sort_order": 0,
           "enabled": 1,
-          "items": []
+          "items": [
+            {
+              "id": "426e6a47-8f81-4a6c-9c37-3bb7908c08a5",
+              "platform_id": "ae2cb25d-81d6-435b-8e64-c6e9e23dd6a0",
+              "type": "link",
+              "sort_order": 0,
+              "enabled": 1,
+              "app_url": "",
+              "claim_url": "https://1.yoourl.net/link/10007296b1e46cba27ca1002EVkEssss",
+              "app_label": "",
+              "claim_label": "",
+              "action_mode": "none",
+              "action_label": null,
+              "text": "同程酒店",
+              "label": null,
+              "value": null,
+              "url": "https://1.yoourl.net/link/10007296b1e46cba27ca1002EVkEssss"
+            }
+          ]
         }
       ]
     },
