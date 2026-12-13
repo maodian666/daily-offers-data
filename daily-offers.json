@@ -1,6 +1,6 @@
 {
-  "version": 70,
-  "updated_at": "2026-12-13T07:16:54.032Z",
+  "version": 71,
+  "updated_at": "2026-12-13T07:19:09.574Z",
   "site": {
     "id": "site-daily-offers",
     "site_key": "daily-offers",
@@ -498,6 +498,15 @@
               "url": "https://1.yoourl.net/link/10006616b0d41306f4f31002Mf5Z5Fyx"
             }
           ]
+        },
+        {
+          "id": "ae2cb25d-81d6-435b-8e64-c6e9e23dd6a0",
+          "category_id": "1225047a-edc6-44b7-8721-bd03c557f4e3",
+          "name": "同程",
+          "preview_limit": 3,
+          "sort_order": 0,
+          "enabled": 1,
+          "items": []
         }
       ]
     },
