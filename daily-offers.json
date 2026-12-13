@@ -1,6 +1,6 @@
 {
-  "version": 69,
-  "updated_at": "2026-12-11T14:48:27.705Z",
+  "version": 70,
+  "updated_at": "2026-12-13T07:16:54.032Z",
   "site": {
     "id": "site-daily-offers",
     "site_key": "daily-offers",
@@ -357,15 +357,15 @@
               "sort_order": 1,
               "enabled": 1,
               "app_url": "",
-              "claim_url": "https://1.yoourl.com/link/10006956ae60adadd2971000e8YsdOAS",
+              "claim_url": "https://yoourl.net/link/10006956b1e4654b1ffa1000JgKmJ1Xq",
               "app_label": "",
               "claim_label": "",
               "action_mode": "none",
               "action_label": null,
-              "text": "领券2",
+              "text": "打车领券2",
               "label": null,
               "value": null,
-              "url": "https://1.yoourl.com/link/10006956ae60adadd2971000e8YsdOAS"
+              "url": "https://yoourl.net/link/10006956b1e4654b1ffa1000JgKmJ1Xq"
             }
           ]
         },
