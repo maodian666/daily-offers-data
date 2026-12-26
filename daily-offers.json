@@ -1,6 +1,6 @@
 {
-  "version": 77,
-  "updated_at": "2026-12-26T14:57:32.575Z",
+  "version": 78,
+  "updated_at": "2026-12-26T14:58:14.316Z",
   "site": {
     "id": "site-daily-offers",
     "site_key": "daily-offers",
@@ -577,6 +577,15 @@
               "url": "https://h5.yunzhanxinxi03.cn/node/entry/xnX6DV?templateType=system&entryType=middle&pid=85a94c4b09e99798ced4&t=1798297004"
             }
           ]
+        },
+        {
+          "id": "9d604cdb-972d-4bcf-9296-4e53eb3ae439",
+          "category_id": "1c8883b2-cfcd-40b3-adf2-4be1581a31f4",
+          "name": "打车集合",
+          "preview_limit": 3,
+          "sort_order": 0,
+          "enabled": 1,
+          "items": []
         }
       ]
     }
