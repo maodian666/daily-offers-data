@@ -1,6 +1,6 @@
 {
-  "version": 76,
-  "updated_at": "2026-12-26T14:57:20.839Z",
+  "version": 77,
+  "updated_at": "2026-12-26T14:57:32.575Z",
   "site": {
     "id": "site-daily-offers",
     "site_key": "daily-offers",
@@ -558,7 +558,25 @@
           "preview_limit": 3,
           "sort_order": 0,
           "enabled": 1,
-          "items": []
+          "items": [
+            {
+              "id": "e041bb93-94e3-4084-b7bc-e851bd4e1d6e",
+              "platform_id": "f35362df-9705-4c30-8ea2-28c73849823a",
+              "type": "link",
+              "sort_order": 0,
+              "enabled": 1,
+              "app_url": "",
+              "claim_url": "https://h5.yunzhanxinxi03.cn/node/entry/xnX6DV?templateType=system&entryType=middle&pid=85a94c4b09e99798ced4&t=1798297004",
+              "app_label": "",
+              "claim_label": "打开",
+              "action_mode": "none",
+              "action_label": null,
+              "text": "外卖集合页",
+              "label": null,
+              "value": null,
+              "url": "https://h5.yunzhanxinxi03.cn/node/entry/xnX6DV?templateType=system&entryType=middle&pid=85a94c4b09e99798ced4&t=1798297004"
+            }
+          ]
         }
       ]
     }
