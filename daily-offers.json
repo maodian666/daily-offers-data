@@ -1,6 +1,6 @@
 {
-  "version": 74,
-  "updated_at": "2026-12-26T14:40:50.717Z",
+  "version": 75,
+  "updated_at": "2026-12-26T14:42:32.675Z",
   "site": {
     "id": "site-daily-offers",
     "site_key": "daily-offers",
@@ -184,6 +184,23 @@
               "text": null,
               "label": "天天领红包",
               "value": "￥qQHK6UipLzU￥/ HU7405, HK6",
+              "url": ""
+            },
+            {
+              "id": "7d64a5c8-86f0-4662-8e2c-aa3d94210a5b",
+              "platform_id": "9f1f494f-41d3-45c6-974f-279946ccbb33",
+              "type": "code",
+              "sort_order": 7,
+              "enabled": 1,
+              "app_url": "tbopen://m.taobao.com/tbopen/index.html?&action=ali.open.nav&module=h5&h5Url=https%3A%2F%2Ftb.ele.me%2Fwow%2Fz%2Funiapp%2F1100497%2Fad-miniapp%2Fet-union%2Fhome%3Fwh_weex%3Dtrue%26weex_mode%3Ddom%26channelInfo%3D%257B%2522subSubChannel%2522%253A%2522miniapp.taobao.et%2522%257D%26alsc_exsrc%3DES0007485972%26o2i_1st_clk%3D__CLICK_ID__%26scene%3D4da432b2305a419db0801a92b883a6da",
+              "claim_url": "",
+              "app_label": "打开淘宝",
+              "claim_label": "",
+              "action_mode": "none",
+              "action_label": null,
+              "text": null,
+              "label": "零食闪购品牌日",
+              "value": "￥Uv2Q6rdGty8￥/ HU7405",
               "url": ""
             }
           ]
